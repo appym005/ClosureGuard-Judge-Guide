@@ -12,6 +12,8 @@ Forge hosts app data in its key-value storage. The app hashes the authenticated 
 
 The app requests read:jira-work and storage:app permissions. It makes no Jira changes and has no external service or analytics integration. A selected saved audit can be downloaded as CSV to the user's device. Handle that file according to your organization's policies.
 
+Forge may make app operational logs available to the app owner for troubleshooting, subject to the site administrator's log-access controls. ClosureGuard does not intentionally log raw worklog bodies or credentials.
+
 ## Retention and deletion
 
 The app retains up to 20 audit snapshots per decision under normal successful retention processing, removing older snapshots as new ones are saved. Use Delete audit to remove a snapshot or Delete record to remove a decision and its history. Confirm the deletion. If deletion fails, retry from the app. These actions do not delete Jira issues or worklogs. Atlassian controls platform storage, backups and uninstall lifecycle.
