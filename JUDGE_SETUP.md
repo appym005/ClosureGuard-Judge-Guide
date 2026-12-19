@@ -36,3 +36,13 @@ If these dates are unavailable, choose one different past UTC date. Use that sam
 ## Interpret results
 
 Only selected issues and visible worklogs are reviewed. Restricted or unrecorded work can remain invisible even when reads succeed. Open status is a review signal. Wind-down authorization is an administrator's declaration. Estimated exposure is outside hours multiplied by the entered rate. It does not verify expenditure. Reads are bounded and may be partial; check warnings and incomplete counts before interpreting totals. Portfolio figures use the latest saved audit per loaded decision and may combine different timestamps. Saved history retains up to 20 snapshots per decision without raw worklogs.
+
+## Optional checks and troubleshooting
+
+- Try a nonexistent issue key in a separate one-off audit. Expect incomplete coverage and a warning. Restore the original keys afterward.
+- If access is denied, verify Jira administrator permission and issue browse access. A second administrator has a separate private registry.
+- If totals differ, check actual UTC start times, duration, issue keys, expiry, visibility and time-tracking configuration. Retry after transient read failures. A successful read cannot reveal restricted logs.
+- If Configure is missing, check Connected Apps and the site selected during installation. If CSV does not download, reload the page, load the saved decision and view the snapshot again. Check browser download permissions.
+- To clean up, use Delete audit or Delete record and confirm. Deleting a record also deletes its history. These actions leave Jira issues and worklogs unchanged. Remove the synthetic Jira issues separately if desired.
+
+For help, use [ClosureGuard support](https://github.com/appym005/ClosureGuard-Judge-Guide/issues). Read the [privacy notice](https://github.com/appym005/ClosureGuard-Judge-Guide/blob/main/PRIVACY.md) before installing.
